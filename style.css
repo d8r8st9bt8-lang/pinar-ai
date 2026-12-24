@@ -1,0 +1,21 @@
+*{box-sizing:border-box} :root{color-scheme:dark;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{margin:0;background:#0a1221;color:#f4f7fc;min-height:100vh}
+.app{max-width:620px;margin:0 auto;min-height:100vh;padding:calc(18px + env(safe-area-inset-top)) 18px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:20px}
+header{display:flex;align-items:center;gap:12px}
+.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#2f6cb2,#17365e);display:grid;place-items:center;font-size:27px}
+h1{font-size:18px;letter-spacing:1.8px;margin:0} header p{margin:3px 0 0;color:#9eb2cf;font-size:12px}
+.status{margin-left:auto;border:1px solid #45658d;color:#a9c9ee;border-radius:30px;padding:6px 10px;font-size:10px;letter-spacing:1px}
+.welcome{border:1px solid #263c5b;border-radius:25px;padding:24px;background:radial-gradient(circle at 85% 10%,#23436c 0,transparent 40%),#12223a}
+.orb{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#76b8ff,#27548d);box-shadow:0 0 35px #3b80c866;font-size:29px;margin-bottom:17px}
+.eyebrow{font-size:10px;letter-spacing:2px;color:#9fc4ef}.welcome h2{font-size:29px;line-height:1.15;margin:8px 0 12px}.muted{color:#b0bfd3;font-size:13px;line-height:1.55;margin:0}
+.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+button{font:inherit;cursor:pointer}
+.quick button{border:1px solid #2a405e;background:#12223a;color:#dce9f9;border-radius:14px;padding:13px;text-align:left;font-size:13px}
+.chat{display:flex;flex-direction:column;gap:10px;min-height:150px}
+.bubble{max-width:88%;padding:13px 15px;border-radius:17px;font-size:14px;line-height:1.5}
+.assistant{background:#172943;border:1px solid #263d5d;align-self:flex-start}
+.user{background:#28588f;align-self:flex-end}
+#chat-form{display:flex;align-items:end;gap:9px;padding:9px;background:#14243b;border:1px solid #304766;border-radius:18px;position:sticky;bottom:8px}
+textarea{resize:none;flex:1;background:transparent;color:#fff;border:0;outline:0;font:inherit;font-size:15px;max-height:130px;padding:9px}
+.send{width:42px;height:42px;border:0;border-radius:13px;background:#4a8bd0;color:white;font-size:20px}
+.footnote{font-size:10px;color:#8295af;line-height:1.5;margin:0 2px}

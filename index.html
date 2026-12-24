@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101b30">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>PINAR AI</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">✦</div>
+      <div><h1>PINAR AI</h1><p>Kişisel yapay zekâ asistanın</p></div>
+      <span class="status">DEMO</span>
+    </header>
+
+    <section class="welcome">
+      <div class="orb">✧</div>
+      <p class="eyebrow">KİŞİSEL ASİSTANIN</p>
+      <h2>Merhaba.<br>Nasıl yardımcı olayım?</h2>
+      <p class="muted">Bu ilk sürüm güvenli arayüz prototipidir. Henüz gerçek yapay zekâ servisine veya bulut hafızasına bağlı değildir.</p>
+    </section>
+
+    <nav class="quick">
+      <button data-prompt="Bana bugün yardımcı olabileceğin konuları anlat.">✦ Sohbet</button>
+      <button data-prompt="Bir konuyu araştırmak istiyorum.">⌕ Araştırma</button>
+      <button data-prompt="Bir fotoğrafı analiz etmek istiyorum.">▧ Görsel</button>
+      <button data-prompt="Bir iş planı hazırlamama yardım et.">▤ İşlerim</button>
+    </nav>
+
+    <section class="chat" aria-live="polite">
+      <div class="bubble assistant">Merhaba! Ben PINAR AI'nin ilk prototipiyim. Bana bir mesaj yazabilirsin.</div>
+      <div id="messages"></div>
+    </section>
+
+    <form id="chat-form">
+      <textarea id="message" rows="1" maxlength="2000" placeholder="PINAR AI'ye yaz..." aria-label="Mesajın"></textarea>
+      <button class="send" type="submit" aria-label="Gönder">➤</button>
+    </form>
+    <p class="footnote">Gizlilik: Bu prototip mesajlarını bir sunucuya göndermez. Hassas bilgi, şifre veya finansal kayıt girmeyin.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

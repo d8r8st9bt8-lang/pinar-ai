@@ -1,0 +1,9 @@
+{
+  "name": "PINAR AI",
+  "short_name": "PINAR AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a1221",
+  "theme_color": "#101b30",
+  "description": "Kişisel yapay zekâ asistanı prototipi"
+}
